@@ -136,3 +136,7 @@ MIT
 ## Contributing
 
 Issues and PRs welcome. This is a small, actively-developed project — if something's broken or missing, open an issue.
+
+## Architecture
+
+See [ARCHITECTURE.md](ARCHITECTURE.md) for the CLI-to-relay request lifecycle, component boundaries, and operational notes.
